@@ -1,0 +1,11 @@
+.browser-profile/
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+artifacts/
+
+# Secretos: nunca subir el .env real ni sus copias
+.env
+.env.*
+!.env.example
